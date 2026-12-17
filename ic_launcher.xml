@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- blue circle -->
+    <path android:fillColor="#1565C0"
+        android:pathData="M24,0A24,24 0,1 1,24,48A24,24 0,1 1,24,0Z" />
+    <!-- thermometer body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M21,10A3,3 0,0 1,27,10V27.5A7,7 0,1 1,21,27.5Z" />
+    <!-- red bulb and column -->
+    <path android:fillColor="#E53935"
+        android:pathData="M24,30A4,4 0,1 1,24,38A4,4 0,1 1,24,30Z M23,17H25V31H23Z" />
+</vector>
